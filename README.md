@@ -1,16 +1,17 @@
-## Hi there 👋
+# 안녕하세요! 백성빈입니다 👋
 
-<!--
-**backseongbin/backseongbin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+- 조선대학교 인공지능공학과 3학년
+- AI/ML에 관심 있는 개발자 지망생
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- Language: Python, JavaScript, TypeScript
+- ML/DL: Scikit-learn, Pandas, NumPy
+- Mobile: React Native (Expo)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- [Titanic ML](https://github.com/backseongbin/titanic-ml) - 타이타닉 생존자 예측 머신러닝 프로젝트 (정확도 82.7%)
+
+## 📚 Currently Learning
+- 머신러닝 / 딥러닝
+- 캐글 대회 참여 중
